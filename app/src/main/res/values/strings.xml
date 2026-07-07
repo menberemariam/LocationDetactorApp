@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Daily Route Logger</string>
+    <string name="start_recording">START RECORDING</string>
+    <string name="stop_recording">STOP RECORDING</string>
+    <string name="distance_format">Distance: %.1f km</string>
+    <string name="duration_format">Duration: %s</string>
+    <string name="delete_session">Delete this session?</string>
+    <string name="delete_confirm">This cannot be undone.</string>
+    <string name="exporting">Exporting GPX file…</string>
+    <string name="gps_lost">GPS signal lost. Recording will resume when GPS returns.</string>
+    <string name="interval_dialog_title">Recording interval (seconds)</string>
+    <string name="channel_recording">Recording</string>
+    <string name="channel_alerts">Alerts</string>
+    <string name="notification_recording_title">Recording route</string>
+</resources>
